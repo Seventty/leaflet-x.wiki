@@ -1,5 +1,3 @@
-## Usage
-
 leaflet-x is quite flexible and was developed thinking about most of the needs that may arise when working with maps. Here are some of the inputs and modules:
 
 ### Inputs / Outputs
