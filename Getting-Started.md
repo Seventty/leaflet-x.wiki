@@ -1,5 +1,3 @@
-## Getting Started
-
 To integrate LeafletX we will not need many steps, follow the steps below to configure LeafletX in your project.
 
 ### Prerequisites
