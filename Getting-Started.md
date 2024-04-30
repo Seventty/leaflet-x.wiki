@@ -1,6 +1,6 @@
 To integrate LeafletX we will not need many steps, follow the steps below to configure LeafletX in your project.
 
-### Prerequisites
+### Pre-requisites
 
 > Angular version 15 or higher is required.
 
