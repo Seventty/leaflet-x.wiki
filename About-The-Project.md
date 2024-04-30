@@ -1,4 +1,4 @@
-<img src="src/assets/leafletx-mainscreen.png" alt="example image">
+<img src="https://i.imgur.com/2vyuHDf.png" alt="example image">
 
 For a long time working with map development with Leaflet and Angular, I've noticed that a lot of time is wasted setting up a map completely from scratch and looking for all the third-party libraries we need to achieve some magic tricks with the drawings and some additional configurations, import some map files and export files from the drawed map layer.
 
