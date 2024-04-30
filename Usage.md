@@ -14,7 +14,7 @@ leaflet-x is quite flexible and was developed thinking about most of the needs t
 | @Input    | mainColor               | #{string}     | Set this input if you want to set a shape color. Blue shape color is default, but you can set a custom color, eg: **#ffcc66**                                                                                                                                                                                                                                                  |
 | @Output   | featureCollectionOutput | GeoJsonResult | This is part of I/O mainstream, emits every action made in the map                                                                                                                                                                                                                                                                                                             |
 
-Example
+### Example
 
 ```html
 <leaflet-x prefix="@Copyright give me a star in GH" watermarkImagePath="assets/exampleImage.png" mainColor="#00ff00" (featureCollectionOutput)="watchFeatureCollectionOutput($event)"></leaflet-x>
