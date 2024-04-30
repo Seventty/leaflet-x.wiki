@@ -1,5 +1,8 @@
 leaflet-x is quite flexible and was developed thinking about most of the needs that may arise when working with maps. Here are some of the inputs and modules:
 
+### Map elements
+<img src='https://imgur.com/jyxbPVE.png'/>
+
 ### Inputs / Outputs
 
 | Decorator | Name                    | Type          | Description                                                                                                                                                                                                                                                                                                                                                                    |
