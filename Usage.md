@@ -21,5 +21,15 @@ leaflet-x is quite flexible and was developed thinking about most of the needs t
 ```
 
 ### Modules
-#### Import Files
-#### Export Files
+
+#### Import Files module
+
+<div>
+<img src='https://i.imgur.com/Ykl3Gcu.gif'/>
+</div>
+
+#### Export Files module
+
+<div>
+<img src='https://imgur.com/zaNhull.gif'/>
+</div>
