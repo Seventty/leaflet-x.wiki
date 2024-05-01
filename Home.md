@@ -19,7 +19,7 @@
   <h3 align="center">Superset Angular leaflet toolkit supercharged with Geoman</h3>
 
   <p align="center">
-    Just a set of tools adapted to Angular to draw shapes in a leaflet map.
+    Just a set of tools adapted to Angular to draw, modify, import and export shapes in a leaflet map.
     <br />
     <a href="https://github.com/Seventty/leaflet-x"><strong>Explore the docs »</strong></a>
     <br />
