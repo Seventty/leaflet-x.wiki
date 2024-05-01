@@ -13,6 +13,8 @@
   - [ ] Portuguese
   - [ ] Russian
 - [ ] Legend Bar
-- [ ] Draw shape manually with formm typing type/lat/lang
+- [ ] Draw shape manually with form typing: shape type / lat / lang
+- [ ] Extensible toolbar
+
 
 See the [open issues](https://github.com/seventty/leaflet-x/issues) for a full list of proposed features (and known issues).
