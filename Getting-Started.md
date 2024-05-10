@@ -32,9 +32,46 @@ To integrate LeafletX we will not need many steps, follow the steps below to con
    providers: [],
    })
    ```
-4. Use it in your component as well as common custom component.
+4. Use it in your component as well as common custom component. Note: You need height space in your component to render the map.
    ```html
-   <leaflet-x></leaflet-x>
+   <div class='map-frame' style='height:100vh;'>
+      <leaflet-x></leaflet-x>
+   </div>
    ```
+
+   Or 
+   ```html
+     <div class='map-frame' style='height:100vh;'>
+      <leaflet-x-legacy></leaflet-x-legacy>
+     </div>
+   ```
+   if you are using the legacy version.
+
+   5. You will see something like this: [map crashed image](https://i.imgur.com/ilsAbNV.png)
+      To solve this, you have to open your **angular.json** file and add the leaflet.css in styles:
+      ```json
+  // ...
+  "projects": {
+    "angular-leaflet-example": {
+      // ...
+      "architect": {
+        "build": {
+          // ...
+          "options": {
+            // ...
+            "styles": [
+               // This leaflet.css file
+              "./node_modules/leaflet/dist/leaflet.css",
+              "src/styles.css"
+            ],
+            // ..
+          },
+          // ...
+        },
+        // ...
+      }
+    }},
+  "defaultProject": "angular-leaflet-example"
+      ```
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
