@@ -49,7 +49,8 @@ To integrate LeafletX we will not need many steps, follow the steps below to con
 
    5. You will see something like this: [map crashed image](https://i.imgur.com/ilsAbNV.png)
       To solve this, you have to open your **angular.json** file and add the leaflet.css in styles:
-      ```json
+      
+```
   // ...
   "projects": {
     "angular-leaflet-example": {
@@ -73,5 +74,3 @@ To integrate LeafletX we will not need many steps, follow the steps below to con
     }},
   "defaultProject": "angular-leaflet-example"
       ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
